@@ -1,0 +1,40 @@
+name: Bug report
+description: Describe a reproducible problem using synthetic data.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Keep real captures, credentials and personal data out of issues.
+        [Report vulnerabilities privately](https://github.com/DrishtiNet/.github/blob/main/SECURITY.md).
+  - type: input
+    id: environment
+    attributes:
+      label: Version and environment
+      placeholder: "Release or commit, OS and browser if relevant"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Use fictional names and the smallest synthetic example you can.
+      placeholder: |
+        1. Open …
+        2. Select …
+        3. Observe …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: Include only sanitized output.
+    validations:
+      required: true
